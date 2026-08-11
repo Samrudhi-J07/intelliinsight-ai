@@ -12,7 +12,7 @@ export default function AnomalyDashboard() {
     if (!selectedDataset) return;
     
     setLoading(true);
-    fetch(`http://localhost:8001/api/anomalies/detect?dataset=${encodeURIComponent(selectedDataset)}`)
+    fetch(`https://intelliinsight-api.onrender.com/api/anomalies/detect?dataset=${encodeURIComponent(selectedDataset)}`)
       .then(res => {
         if (!res.ok) throw new Error('Failed to fetch anomalies');
         return res.json();

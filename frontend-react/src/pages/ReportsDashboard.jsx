@@ -32,7 +32,7 @@ export default function ReportsDashboard() {
     setReportResult(null);
     
     try {
-      const res = await fetch(`http://localhost:8001/api/reports/multi-agent`, {
+      const res = await fetch(`https://intelliinsight-api.onrender.com/api/reports/multi-agent`, {
         method: 'POST',
         headers: { 
           'Content-Type': 'application/json',
@@ -71,7 +71,7 @@ export default function ReportsDashboard() {
     setError('');
     
     try {
-      const res = await fetch(`http://localhost:8001/api/reports/generate?dataset=${encodeURIComponent(selectedDataset)}&format=${format}`, {
+      const res = await fetch(`https://intelliinsight-api.onrender.com/api/reports/generate?dataset=${encodeURIComponent(selectedDataset)}&format=${format}`, {
         method: 'POST',
         headers: { 'Authorization': `Bearer ${localStorage.getItem('token')}` }
       });
@@ -105,7 +105,7 @@ export default function ReportsDashboard() {
     setScheduleError('');
     
     try {
-      const res = await fetch('http://localhost:8001/api/reports/schedule', {
+      const res = await fetch('https://intelliinsight-api.onrender.com/api/reports/schedule', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',

@@ -4,7 +4,7 @@ import { Activity, AlertTriangle, CheckCircle, Database } from 'lucide-react';
 import { ResponsiveContainer, BarChart, Bar, XAxis, Tooltip, CartesianGrid } from 'recharts';
 import { LottieProcessingPopup } from './ui/PremiumPopups';
 
-const API_URL = 'http://localhost:8001/api';
+const API_URL = 'https://intelliinsight-api.onrender.com/api';
 
 export default function EmbeddedDataProfiler({ datasetName }) {
   const [profile, setProfile] = useState(null);

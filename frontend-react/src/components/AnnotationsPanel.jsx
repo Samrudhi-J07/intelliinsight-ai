@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import axios from 'axios';
 import { X, Save, MessageSquare, Tag, Paperclip, FileText, Send, Plus } from 'lucide-react';
 
-const API_URL = 'http://localhost:8001/api';
+const API_URL = 'https://intelliinsight-api.onrender.com/api';
 
 export default function AnnotationsPanel({ datasetName, columnName, onClose, showNotification }) {
   const [activeTab, setActiveTab] = useState('description');

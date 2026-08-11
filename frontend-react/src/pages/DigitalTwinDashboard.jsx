@@ -30,7 +30,7 @@ export default function DigitalTwinDashboard() {
     setLoading(true);
     setError('');
     try {
-      const res = await fetch(`http://localhost:8001/api/twin/simulate?dataset=${encodeURIComponent(selectedDataset)}`, {
+      const res = await fetch(`https://intelliinsight-api.onrender.com/api/twin/simulate?dataset=${encodeURIComponent(selectedDataset)}`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',

@@ -12,7 +12,7 @@ export default function ForecastingDashboard() {
     if (!selectedDataset) return;
     
     setLoading(true);
-    fetch(`http://localhost:8001/api/forecasting/run?dataset=${encodeURIComponent(selectedDataset)}`)
+    fetch(`https://intelliinsight-api.onrender.com/api/forecasting/run?dataset=${encodeURIComponent(selectedDataset)}`)
       .then(async res => {
         if (!res.ok) {
           const errData = await res.json().catch(() => ({}));

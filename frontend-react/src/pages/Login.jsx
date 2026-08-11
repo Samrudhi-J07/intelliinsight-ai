@@ -13,7 +13,7 @@ export default function Login() {
     e.preventDefault();
     setError('');
 
-    const url = isLogin ? 'http://localhost:8001/api/auth/token' : 'http://localhost:8001/api/auth/register';
+    const url = isLogin ? 'https://intelliinsight-api.onrender.com/api/auth/token' : 'https://intelliinsight-api.onrender.com/api/auth/register';
     
     try {
       let body;

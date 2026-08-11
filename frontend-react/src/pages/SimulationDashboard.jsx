@@ -13,7 +13,7 @@ export default function SimulationDashboard() {
 
   const runSimulation = () => {
     setLoading(true);
-    fetch('http://localhost:8001/api/simulation/run', {
+    fetch('https://intelliinsight-api.onrender.com/api/simulation/run', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({

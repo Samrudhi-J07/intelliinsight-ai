@@ -3,7 +3,7 @@ import axios from 'axios';
 import { Activity, Server, Zap, AlertTriangle, ShieldCheck } from 'lucide-react';
 import Card from '../components/ui/card';
 
-const API_URL = 'http://localhost:8001/api';
+const API_URL = 'https://intelliinsight-api.onrender.com/api';
 
 const UsageDashboard = () => {
   const [usageData, setUsageData] = useState(null);

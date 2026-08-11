@@ -9,7 +9,7 @@ export default function DatasetSelector({ selectedDataset, setSelectedDataset })
   const fetchDatasets = () => {
     setLoading(true);
     setError(false);
-    fetch('http://localhost:8001/api/datasets/available')
+    fetch('https://intelliinsight-api.onrender.com/api/datasets/available')
       .then(res => {
         if (!res.ok) throw new Error("Server error");
         return res.json();

@@ -24,7 +24,7 @@ export default function ComplianceDashboard() {
     setError('');
     setSuccessMsg('');
     try {
-      const res = await fetch(`http://localhost:8001/api/compliance/scan?dataset=${encodeURIComponent(selectedDataset)}`);
+      const res = await fetch(`https://intelliinsight-api.onrender.com/api/compliance/scan?dataset=${encodeURIComponent(selectedDataset)}`);
       const data = await res.json();
       if (!res.ok) throw new Error(data.detail || 'Scan failed');
       setReport(data);
@@ -48,7 +48,7 @@ export default function ComplianceDashboard() {
     setSuccessMsg('');
     
     try {
-      const res = await fetch('http://localhost:8001/api/compliance/anonymize', {
+      const res = await fetch('https://intelliinsight-api.onrender.com/api/compliance/anonymize', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({

@@ -3,7 +3,7 @@ import axios from 'axios';
 import { X, Activity, AlertTriangle, CheckCircle, BarChart2 } from 'lucide-react';
 import { LottieProcessingPopup } from './ui/PremiumPopups';
 
-const API_URL = 'http://localhost:8001/api';
+const API_URL = 'https://intelliinsight-api.onrender.com/api';
 
 export default function DataProfiler({ datasetName, onClose }) {
   const [profile, setProfile] = useState(null);

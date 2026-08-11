@@ -12,7 +12,7 @@ export default function HealthScoreDashboard() {
     if (!selectedDataset) return;
     
     setLoading(true);
-    fetch(`http://localhost:8001/api/health/score?dataset=${encodeURIComponent(selectedDataset)}`)
+    fetch(`https://intelliinsight-api.onrender.com/api/health/score?dataset=${encodeURIComponent(selectedDataset)}`)
       .then(res => {
         if (!res.ok) throw new Error('Failed to fetch health score');
         return res.json();

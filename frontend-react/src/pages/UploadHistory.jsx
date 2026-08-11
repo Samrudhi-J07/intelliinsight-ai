@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import axios from 'axios';
 import { FileText, RefreshCw, GitCommit, Database, ShieldCheck, HardDrive, Search } from 'lucide-react';
 
-const API_URL = 'http://localhost:8001/api';
+const API_URL = 'https://intelliinsight-api.onrender.com/api';
 
 const UploadHistory = () => {
   const [datasets, setDatasets] = useState([]);

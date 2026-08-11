@@ -9,7 +9,7 @@ import AnnotationsPanel from '../components/AnnotationsPanel';
 import EmbeddedDataProfiler from '../components/EmbeddedDataProfiler';
 import { triggerConfetti } from '../components/ui/PremiumPopups';
 
-const API_URL = 'http://localhost:8001/api';
+const API_URL = 'https://intelliinsight-api.onrender.com/api';
 
 export default function DataHub() {
   const [dataPreview, setDataPreview] = useState([]);

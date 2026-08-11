@@ -4,7 +4,7 @@ import { Send, Bot, User, Database, ChevronDown, Zap, Trash2, HelpCircle, BarCha
 import ReactMarkdown from 'react-markdown';
 import Plot from 'react-plotly.js';
 
-const API_URL = 'http://localhost:8001/api';
+const API_URL = 'https://intelliinsight-api.onrender.com/api';
 
 const TypewriterMessage = ({ text, onComplete }) => {
   const [displayedText, setDisplayedText] = useState('');

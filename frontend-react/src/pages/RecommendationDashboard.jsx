@@ -8,7 +8,7 @@ export default function RecommendationDashboard() {
   const [error, setError] = useState(null);
 
   useEffect(() => {
-    fetch('http://localhost:8001/api/recommendations/generate')
+    fetch('https://intelliinsight-api.onrender.com/api/recommendations/generate')
       .then(async res => {
         if (!res.ok) {
            const errData = await res.json().catch(() => ({}));
