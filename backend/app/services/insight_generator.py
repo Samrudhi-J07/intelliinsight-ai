@@ -5,12 +5,8 @@ import pandas as pd
 import numpy as np
 
 # Adjust imports based on the directory structure
-try:
-    from app.services.anomaly_detector import AnomalyDetector
-    from app.services.recommendation_engine import RecommendationEngine
-except ImportError:
-    from anomaly_detector import AnomalyDetector
-    from recommendation_engine import RecommendationEngine
+from .anomaly_detector import AnomalyDetector
+from .recommendation_engine import RecommendationEngine
 
 logger = logging.getLogger(__name__)
 

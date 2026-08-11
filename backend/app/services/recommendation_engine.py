@@ -7,7 +7,7 @@ from typing import List, Dict, Any
 # Ensure correct imports
 sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '../../../')))
 from app.models.recommendation import Recommendation, RecommendationCategory, RecommendationPriority, ImpactScore, ImplementationStep
-from backend.ml.scoring import RecommendationScorer
+from ml.scoring import RecommendationScorer
 from app.services.recommendation_visualizer import generate_impact_matrix, generate_priority_heatmap
 
 class RecommendationEngine:
