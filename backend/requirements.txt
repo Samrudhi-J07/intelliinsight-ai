@@ -30,3 +30,5 @@ statsmodels==0.14.6
 tiktoken==0.13.0
 uvicorn==0.52.1
 xgboost==3.4.0
+
+bcrypt==4.1.2
