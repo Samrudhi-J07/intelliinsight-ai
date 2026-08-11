@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import axios from 'axios';
 import { Activity, Server, Zap, AlertTriangle, ShieldCheck } from 'lucide-react';
-import Card from '../components/ui/card';
+import Card from '../components/ui/Card';
 
 const API_URL = 'https://intelliinsight-api.onrender.com/api';
 
